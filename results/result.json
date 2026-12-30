@@ -1,0 +1,17 @@
+{
+ "name": "rob4_vpp",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4681,
+ "chance": 0.8008,
+ "first10_loss": 0.86584,
+ "last10_loss": 0.29716,
+ "gpu_h": 0.175,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 09:33",
+ "notes": "Video Prediction Policy (Hu et al. 2025): features of a single denoising step of a video model, condensed by learned queries, condition a diffusion action head; open loop, normalised actions; 23.2 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.4 GiB; seed 777"
+}
